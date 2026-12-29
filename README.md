@@ -29,7 +29,12 @@ copyright and trademark notices.
 ## Licence
 
 The fonts are licensed under the SIL Open Font License, Version 1.1. The full
-text, as distributed upstream, is in `OFL.txt`. This repository contains no
-other material beyond this README and the checksum list.
+text, as distributed upstream, is in `OFL.txt`.
+
+## Use from Rust
+
+`Cargo.toml` and `src/lib.rs` expose each font as a static byte slice
+(`pdfcer_fonts_cjk::JAPANESE` and so on) so a build can depend on this
+repository by git revision. That file contains no logic.
 
 pdfcer itself is MIT-licensed; that licence does not apply to these fonts.

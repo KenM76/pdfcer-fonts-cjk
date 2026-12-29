@@ -1,0 +1,9 @@
+[package]
+name = "pdfcer-fonts-cjk"
+version = "0.1.0"
+edition = "2021"
+description = "Unmodified Noto Sans CJK Regular fonts as byte slices, for builds of pdfcer that bundle a CJK fallback"
+license = "OFL-1.1"
+repository = "https://github.com/KenM76/pdfcer-fonts-cjk"
+publish = false
+include = ["src/**", "fonts/**", "OFL.txt", "README.md"]
